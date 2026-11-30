@@ -8,6 +8,7 @@ A simple, mobile-friendly website for Northwest Baptist Church. It is plain HTML
 |---|---|
 | `index.html` | Home |
 | `about.html` | About Us (story, mission, beliefs) |
+| `devotionals.html` | Devotionals (newest devotional on top) |
 | `visit.html` | Service Times & Location |
 | `contact.html` | Contact Us |
 | `404.html` | "Page not found" page |
@@ -37,6 +38,7 @@ Every piece of church-specific information is shown as highlighted text in squar
 
 **Not yet provided**
 - Church logo (currently a simple cross icon) and preferred colors
+- Devotionals page: the first devotional (date, author, title, Bible reference, key verse in KJV, message, and closing prayer). To add another devotional later, copy the block marked DEVOTIONAL ENTRY in `devotionals.html` and paste it above the previous one.
 
 ## Hosting
 
