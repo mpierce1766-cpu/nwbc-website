@@ -30,7 +30,7 @@ Shared files:
 - Photo beside the pastor's message: side view of the church (`images/church-side.jpg`)
 - About page: Our Story, What We Believe (KJV), and Our Mission
 - Give page removed at the church's request (2026-11-27)
-- Devotionals page: posted weekly, newest on top. First devotional (2026-11-30): "Light Through Broken Vessels". To add one, copy the TEMPLATE in the comment near the top of `devotionals.html`.
+- Devotionals page: posted weekly, newest on top. First devotional (week of November 30, 2026): "Light Through Broken Vessels". To add one, copy the TEMPLATE in the comment near the top of `devotionals.html`.
 - Service Times page: parking, accessibility, and all four What to Expect boxes
 
 ## Placeholders to fill in
