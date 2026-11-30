@@ -432,3 +432,6 @@ p { margin: 0 0 1em; }
 .devo-passage p { margin: 0; }
 .devo-prayer { border-top: 1px solid var(--color-border); padding-top: 1rem; margin-bottom: 0; }
 .devo-cta { text-align: center; }
+.devo-scripture { margin-bottom: 0.5rem; }
+.devo-passage cite { font-style: normal; font-family: var(--font-body, inherit); font-size: 0.85em; color: var(--color-muted); white-space: nowrap; }
+.devo-passage + .devo-passage { margin-top: -0.5rem; }
