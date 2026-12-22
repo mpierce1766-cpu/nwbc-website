@@ -40,6 +40,10 @@ Every piece of church-specific information is shown as highlighted text in squar
 **Not yet provided**
 - Church logo (currently a simple cross icon) and preferred colors
 
+## Visitor statistics
+
+Every page loads Cloudflare Web Analytics from the snippet just above `</body>`. When you add a new page, copy that snippet into it. To see the numbers, sign in to Cloudflare and open Web Analytics.
+
 ## Hosting
 
 The site runs on GitHub Pages (Settings, then Pages, then deploy from the `main` branch, root folder).
